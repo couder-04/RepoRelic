@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/icon.png" width="140" alt="RepoRelic icon" />
-</p>
+<p align="center"><img src=".github/banner.svg" width="100%" alt="RepoRelic: Digs through Python code and tests the risky parts" /></p>
 
 <h1 align="center">RepoRelic</h1>
 
