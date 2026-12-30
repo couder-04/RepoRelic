@@ -88,4 +88,4 @@ Open the folder in VS Code and press F5.
 
 ## Credits and license
 
-Built by [Parth Tomar](https://github.com/couder-04) and Ayaan Mustafa. The extension is under the [MIT license](extension/LICENSE).
+Built by [Parth Tomar](https://github.com/couder-04) and Ayaan Mustafa. Released under the [MIT license](LICENSE).
